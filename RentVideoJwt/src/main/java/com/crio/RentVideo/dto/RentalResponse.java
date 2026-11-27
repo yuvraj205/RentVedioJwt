@@ -1,0 +1,26 @@
+package com.crio.RentVideo.dto;
+import java.time.LocalDateTime;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class RentalResponse {
+	private Long rentalId;
+
+    private Long videoId;
+
+    private String videoTitle;
+
+    private LocalDateTime rentedAt;
+
+    private LocalDateTime returnedAt;
+
+    private String status;
+}
